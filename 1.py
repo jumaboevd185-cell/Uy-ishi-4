@@ -1,7 +1,5 @@
-a=int(input("son kiriting: "))
-b=0
-for i in range(1,11):
-    print(i,end=" ")
-    b+=i
-
-print("Yig'indi=",b)    
+set1={1,2,3,4,5,6}
+set2={4,5,6,7,8,9}
+u=set1 & set2
+a=set1-set2
+print(sum(u)-sum(a))

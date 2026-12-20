@@ -1,5 +1,6 @@
-n = int(input("n="))
+set1={'olma', 'anor', 'youtube', 'instagram', 'gilos'}
+set2={'youtube', 'gilos', 'anor', 'BMW', 'Tesla', 'Nissan'}
+set3={'gilos', 'olma', 'instagram', 'Tesla', 'Nissan'}
 
-for i in range(n, 0, -1):
-    if i % 2 == 0:
-        print(i, end=" ")
+natija=(set1 & set2)-set3
+print(", ".join(natija))

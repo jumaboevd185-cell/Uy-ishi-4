@@ -1,5 +1,7 @@
-n = int(input("n="))
+ali = {"Toshkent", "Samarqand", "Buxoro", "Andijon"}
+vali = {"Toshkent", "Farg'ona", "Buxoro", "Xiva"}
 
-for i in range(n, 0, -1):
-    if i % 2 == 0:
-        print(i, end=" ")
+a=ali & vali
+b=ali-vali
+print(a)
+print(b)

@@ -1,8 +1,4 @@
-for son in range(10, 100):
-    tub = True
-    for i in range(2, son):
-        if son % i == 0:
-            tub = False
-            break
-    if tub:
-        print(son, end=" ")
+soz1 = input("1-so'zni kiriting: ")
+soz2 = input("2-so'zni kiriting: ")
+
+print(sorted(soz1) == sorted(soz2))
