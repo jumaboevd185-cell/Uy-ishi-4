@@ -1,7 +1,16 @@
-ali = {"Toshkent", "Samarqand", "Buxoro", "Andijon"}
-vali = {"Toshkent", "Farg'ona", "Buxoro", "Xiva"}
+import os
+os.system("cls")
 
-a=ali & vali
-b=ali-vali
-print(a)
-print(b)
+professions = {
+    "Bill Gates": "Dasturchi",
+    "Cristiano Ronaldo": "Futbolchi",
+    "Elon Musk": "Tadbirkor",
+    "Messi": "Futbolchi"
+}
+
+ism=input("Ismingizni kiriting:")
+if ism in professions:
+    print(professions[ism])
+else:
+    print("Bunday shaxs yoq")
+     

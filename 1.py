@@ -1,5 +1,12 @@
-set1={1,2,3,4,5,6}
-set2={4,5,6,7,8,9}
-u=set1 & set2
-a=set1-set2
-print(sum(u)-sum(a))
+import os
+os.system("cls")
+cars = {
+    "Malibu": 35000,
+    "Spark": 12000,
+    "Cobalt": 18000,
+    "Tracker": 28000
+}
+
+print("Eng qimmat,", max(cars,key=cars.get))
+print("eng arzon: ", min(cars, key=cars.get))
+print("O'rtacha qiymat: ", sum(cars.values()) / len(cars))

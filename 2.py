@@ -1,6 +1,12 @@
-set1={'olma', 'anor', 'youtube', 'instagram', 'gilos'}
-set2={'youtube', 'gilos', 'anor', 'BMW', 'Tesla', 'Nissan'}
-set3={'gilos', 'olma', 'instagram', 'Tesla', 'Nissan'}
+import os
+os.system("cls")
+movies = {
+    "Titanic": 1997,
+    "Avatar": 2009,
+    "Inception": 2010,
+    "Interstellar": 2014
+}
 
-natija=(set1 & set2)-set3
-print(", ".join(natija))
+for i in movies:
+    if movies[i]>2000:
+        print(i)
