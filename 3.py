@@ -1,12 +1,6 @@
-import os
-os.system("cls")
+set1 = {1,2,3,4,5,6}
+set2 = {4,5,6,7,8,9}
 
-speed = {
-    "Tesla": 250,
-    "BMW": 240,
-    "Mercedes": 260,
-    "Audi": 230
-}
-
-for i in sorted(speed,key=speed.get,reverse=True):
-    print(i, speed[i])
+a=set1^set2
+t=(sorted(a,reverse=True))
+print(t)
